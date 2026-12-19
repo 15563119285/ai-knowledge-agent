@@ -1,0 +1,30 @@
+### 健康检查
+GET http://localhost:8000/api/health
+
+### 知识库问答
+POST http://localhost:8000/api/chat
+Content-Type: application/json
+
+{
+  "message": "下单后商品为什么被锁定？"
+}
+
+### 商品搜索 Function Calling
+POST http://localhost:8000/api/chat
+Content-Type: application/json
+
+{
+  "message": "帮我找一下 Java 教材"
+}
+
+### 订单查询（接入 Java 后端时携带 JWT）
+POST http://localhost:8000/api/chat
+Content-Type: application/json
+
+{
+  "message": "查询订单 T20261219001",
+  "token": "替换为Java登录token"
+}
+
+### 重建知识库
+POST http://localhost:8000/api/knowledge/rebuild
